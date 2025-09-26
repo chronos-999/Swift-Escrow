@@ -1,0 +1,22 @@
+{
+  "name": "Secure Escrow Bot",
+  "description": "A professional Telegram Escrow Bot with CoinSwap functionality.",
+  "env": {
+    "BOT_TOKEN": {
+      "description": "Telegram bot token from BotFather",
+      "required": true
+    },
+    "BTC_ADDRESS": {
+      "description": "Your Bitcoin receiving address",
+      "required": true
+    },
+    "CONTACT_EMAIL": {
+      "description": "Your contact email",
+      "required": true
+    },
+    "ADMIN_ID": {
+      "description": "Telegram User ID for admin",
+      "required": true
+    }
+  }
+}
